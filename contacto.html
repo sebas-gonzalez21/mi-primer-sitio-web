@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Barbería El Estilo</title>
+</head>
+<body>
+    <header>
+        <h1>Contacto</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="about.html">Nosotros</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="multimedia.html">Multimedia</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Envíanos un mensaje</h2>
+
+        <form action="https://httpbin.org/post" method="POST">
+            <label>Nombre:</label>
+            <input type="text" name="nombre" required>
+
+            <br><br>
+
+            <label>Correo:</label>
+            <input type="email" name="correo" required>
+
+            <br><br>
+
+            <label>Mensaje:</label><br>
+            <textarea name="mensaje" rows="5" required></textarea>
+
+            <br><br>
+
+            <input type="submit" value="Enviar">
+        </form>
+
+        <h2>Ubicación</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7932.304333386843!2d-75.59966938009441!3d6.243668216995385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sco!4v1764280433522!5m2!1ses!2sco" 
+            width="400" height="300" style="border:0;" allowfullscreen 
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+        <h2>Síguenos en nuestras redes</h2>
+
+        <div>
+            <a href="https://www.instagram.com/soycrisvalencia/?hl=es" target="_blank">
+                <img src="https://1000marcas.net/wp-content/uploads/2019/11/Instagram-Logo-2016.png" alt="Instagram" width="60" height="60">
+            </a>
+
+            <a href="https://www.tiktok.com/@soycrisvalencia_" target="_blank">
+                <img src="https://img.freepik.com/psd-premium/logotipo-tiktok_705838-12827.jpg?semt=ais_hybrid&w=740&q=80" alt="TikTok" width="60" height="60">
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Barbería El Estilo</p>
+    </footer>
+</body>
+</html>
